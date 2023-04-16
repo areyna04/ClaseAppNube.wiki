@@ -1,1 +1,44 @@
-Welcome to the ClaseAppNube wiki!
+# Desarrollo de Software en la Nube.
+
+| Proyecto    | Cloud Conversion Tool.  |
+|---|---|
+| **Team**       | 14 | 
+
+| Integrantes |Nombre             |   Rol                       | Correo|
+| :---: | :---: | :---: | :---: |
+|     1        | Wilson aponte     | Scrum Master   | w.aponte@uniandes.edu.co     |
+|     2        | Leonardo Wilches  | Product Owner  | l.wilchesm@uniandes.edu.co   |
+|     3        | Arturo Reyna      | Desarrollador  | a.reyna@uniandes.edu.co      |
+|     4        | Mario Gomez       | Desarrollador  | mr.gomezc1@uniandes.edu.co   |
+
+
+## Contexto
+
+
+## Requerimientos
+
+#### Requerimientos Funcionales:
+
+[Historias de Usuario]()
+
+[Backlog]()
+
+#### Requerimientos No Funcionales:
+
+Tecnología: 
+   Backend: Python + FLASK + celery + redis + Gunicorn + nginx
+   FrontEnd: Postman
+   Gestión Proyecto: GitHub
+
+Tiempo: Se debe culminar en 2 Sprint.
+
+## Control de Cambios
+
+
+| ID        |     c1                                               |
+| :---: | --- |
+| Tipo      |     Tipo cambio, Tecnología, componente,etc          |
+| Cambio    |     Descripción de cambio.                           |
+| Impacto   |     Impacto generado.                                |
+| Desición  |     descripción La decisión realizada justificación. |
+
