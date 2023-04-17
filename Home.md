@@ -19,9 +19,11 @@
 
 #### Requerimientos Funcionales:
 
-[Historias de Usuario]()
+Arquitectura:
 
-[Backlog]()
+![Arquitectura_App_convertidor_v2](https://user-images.githubusercontent.com/111325464/232382610-d2d3f9f3-f4d9-447e-8f71-b5cc320f74d0.JPG)
+
+
 
 #### Requerimientos No Funcionales:
 
