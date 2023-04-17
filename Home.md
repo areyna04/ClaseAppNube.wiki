@@ -19,26 +19,19 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 | HU | Descripción |
 |--|--|
-|1| Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. Para crear una cuenta se deben especificar los campos: usuario, correo electrónico y contraseña. El correo electrónico debe ser único en la plataforma dado que este se usa para la autenticación de los usuarios en la aplicación|
+|1| Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. Para crear una cuenta se deben especificar los campos: usuario, correo electrónico y contraseña. El correo electrónico debe ser único en la plataforma dado que este se usa para la autenticación de los usuarios en la aplicación.|
 
-2 Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web, el usuario 
-provee el correo electrónico/usuario y la contraseña con la que creó la cuenta de usuario en la 
-aplicación.
+|2| Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web, el usuario provee el correo electrónico/usuario y la contraseña con la que creó la cuenta de usuario en la aplicación.|
 
-3.Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de conversión de un 
-usuario.
+|3| Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de conversión de un usuario.|
 
-4 Desarrollar y exponer un servicio REST (POST) para subir y cambiar el formato de un archivo. El 
-usuario debe proveer el archivo que desea convertir, el formato al cual desea cambiarlo.
+|4| Desarrollar y exponer un servicio REST (POST) para subir y cambiar el formato de un archivo. El usuario debe proveer el archivo que desea convertir, el formato al cual desea cambiarlo.|
 
-5 Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de 
-conversión específica.
+|5| Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de conversión específica.|
 
-6 Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que 
-original o el archivo procesado de un usuario.
+|6| Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que original o el archivo procesado de un usuario.|
 
-7 Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo 
-convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.
+|7| Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.|
 
 ## Arquitectura:
 
