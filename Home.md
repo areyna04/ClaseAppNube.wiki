@@ -13,11 +13,13 @@
 
 
 ## Contexto
-
+Se requiere desarrollar aplicacion Web que permita a un usuario subir un archivo en cualquier formato multimedia, elegir elegir entre 3 formatos de compresión: ZIP, TAR.GZ, TAR.BZ2 y la aplicación entregue el archivo cargado en el formato seleccionado.
 
 ## Requerimientos
 
 #### Requerimientos Funcionales:
+
+
 
 Arquitectura:
 
