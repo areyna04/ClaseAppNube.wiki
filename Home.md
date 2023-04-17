@@ -21,6 +21,18 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 Para crear una cuenta se deben especificar los campos: usuario, correo electrónico y contraseña. El 
 correo electrónico debe ser único en la plataforma dado que este se usa para la autenticación de los 
 usuarios en la aplicación
+2 Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web, el usuario 
+provee el correo electrónico/usuario y la contraseña con la que creó la cuenta de usuario en la 
+aplicación.
+3.Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de conversión de un 
+usuario.
+
+4 Desarrollar y exponer un servicio REST (POST) para subir y cambiar el formato de un archivo. El 
+usuario debe proveer el archivo que desea convertir, el formato al cual desea cambiarlo.
+
+
+
+
 
 
 
