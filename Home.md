@@ -42,6 +42,8 @@ Tiempo: Se debe culminar en 2 Sprint.
 
 ## Teamwork Postman and Collection request
 [invitación para colaborar](https://app.getpostman.com/join-team?invite_code=6b67743e903ad9a7e24953ea16bc394a)
+
+
 [Collection](https://miso202302-g14.postman.co/workspace/Team-Workspace~bee83e6a-727a-4647-89b8-cfbace73d365/request/26935270-cd802589-74aa-48cc-a555-3344f0023ee7)
 
 
