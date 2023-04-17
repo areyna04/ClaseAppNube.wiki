@@ -33,16 +33,15 @@ usuario.
 usuario debe proveer el archivo que desea convertir, el formato al cual desea cambiarlo.
 
 5 Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de 
-conversión específica
+conversión específica.
 
+6 Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que 
+original o el archivo procesado de un usuario.
 
+7 Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo 
+convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.
 
-
-
-
-
-
-Arquitectura:
+## Arquitectura:
 
 ![Arquitectura_App_convertidor_v2](https://user-images.githubusercontent.com/111325464/232382610-d2d3f9f3-f4d9-447e-8f71-b5cc320f74d0.JPG)
 
