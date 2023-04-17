@@ -23,7 +23,9 @@ Arquitectura:
 
 ![Arquitectura_App_convertidor_v2](https://user-images.githubusercontent.com/111325464/232382610-d2d3f9f3-f4d9-447e-8f71-b5cc320f74d0.JPG)
 
+### Video Sprint 1
 
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/ETkwxJhlV2lJuEImK4xY3jQBQeSPELIcQMqw7fUfwruvbw?e=l9Ggi0)
 
 #### Requerimientos No Funcionales:
 
@@ -43,4 +45,5 @@ Tiempo: Se debe culminar en 2 Sprint.
 | Cambio    |     Descripción de cambio.                           |
 | Impacto   |     Impacto generado.                                |
 | Desición  |     descripción La decisión realizada justificación. |
+
 
