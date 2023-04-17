@@ -27,6 +27,10 @@ Arquitectura:
 
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/ETkwxJhlV2lJuEImK4xY3jQBQeSPELIcQMqw7fUfwruvbw?e=l9Ggi0)
 
+#### Documento de Pruebas
+
+[Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/ESJ2THy8oopBhkjCAPpFocoB8nGrdZhPM99veiRjy2MW-A?e=YFsGJA)
+
 #### Requerimientos No Funcionales:
 
 Tecnología: 
