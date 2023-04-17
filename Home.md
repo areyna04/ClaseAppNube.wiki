@@ -13,11 +13,17 @@
 
 
 ## Contexto
-Se requiere desarrollar aplicacion Web que permita a un usuario subir un archivo en cualquier formato multimedia, elegir elegir entre 3 formatos de compresión: ZIP, TAR.GZ, TAR.BZ2 y la aplicación entregue el archivo cargado en el formato seleccionado.
+Se requiere desarrollar aplicación Web que permita a un usuario registrarse, realizar login y posteriormente subir un archivo en cualquier formato multimedia, elegir entre 3 formatos de compresión: ZIP, TAR.GZ, TAR.BZ2 y la aplicación devuelve el archivo cargado en formato comprimido según la elección realizada de formato de compresión por el usuario.
 
-## Requerimientos
+## Requerimientos Funcionales:
 
-#### Requerimientos Funcionales:
+1 Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. 
+Para crear una cuenta se deben especificar los campos: usuario, correo electrónico y contraseña. El 
+correo electrónico debe ser único en la plataforma dado que este se usa para la autenticación de los 
+usuarios en la aplicación
+
+
+
 
 
 
