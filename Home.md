@@ -41,7 +41,7 @@ Tecnología:
 Tiempo: Se debe culminar en 2 Sprint.
 
 ## Teamwork Postman and Collection request
-[Video](https://app.getpostman.com/join-team?invite_code=6b67743e903ad9a7e24953ea16bc394a)
+[Postman](https://app.getpostman.com/join-team?invite_code=6b67743e903ad9a7e24953ea16bc394a)
 
 
 ## Control de Cambios
