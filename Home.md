@@ -27,17 +27,27 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 |6| Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que original o el archivo procesado de un usuario.|
 |7| Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.|
 
-## Arquitectura:
+## Entrega 1 : Entorno Tradicional 
+
+### Arquitectura:
 
 ![Arquitectura_App_convertidor_v2](https://user-images.githubusercontent.com/111325464/232382610-d2d3f9f3-f4d9-447e-8f71-b5cc320f74d0.JPG)
 
-### Video Sprint 1
+### Video 
 
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/ETkwxJhlV2lJuEImK4xY3jQBQeSPELIcQMqw7fUfwruvbw?e=l9Ggi0)
 
-#### Documento de Pruebas
+### Pruebas
 
 [Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/ESJ2THy8oopBhkjCAPpFocoB8nGrdZhPM99veiRjy2MW-A?e=YFsGJA)
+
+## Entrega 2 : Despliegue Sencillo en la Nube
+
+## Arquitectura
+
+## Video
+
+## Pruebas
 
 #### Requerimientos No Funcionales:
 
