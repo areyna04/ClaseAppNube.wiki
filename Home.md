@@ -45,11 +45,15 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Arquitectura
 
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/ETV7lkINpBtJmj35pgU9M-MBqMZYBC0u3WynZa_4BNkmug?e=8vC8vd)
+
 ### Video
 
 ### Pruebas
 
-#### Requerimientos No Funcionales:
+[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/Ed-Zj3AOurhKkJ7ZEJWtaI0BQENA_0yEqDO49xU128v4lw?e=N1aIjI)
+
+## Requerimientos No Funcionales:
 
 Tecnología: 
    Backend: Python + FLASK + celery + redis + Gunicorn + nginx
