@@ -43,11 +43,11 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ## Entrega 2 : Despliegue Sencillo en la Nube
 
-## Arquitectura
+### Arquitectura
 
-## Video
+### Video
 
-## Pruebas
+### Pruebas
 
 #### Requerimientos No Funcionales:
 
