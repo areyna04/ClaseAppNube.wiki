@@ -45,7 +45,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Arquitectura
 
-[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/ETV7lkINpBtJmj35pgU9M-MBqMZYBC0u3WynZa_4BNkmug?e=8vC8vd)
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EUUfkg9kq-1PjVZ0g-TpmRgB4HPtE8sdqWMMnwEa_9Eodw?e=jt9OB4)
 
 ### Video
 
@@ -63,7 +63,7 @@ Cloud-SQL
 
 ### Pruebas
 
-[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/Ed-Zj3AOurhKkJ7ZEJWtaI0BQENA_0yEqDO49xU128v4lw?e=N1aIjI)
+[Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/ERfBhPiM8z5MvnDuF91pIp0Bo7joh3g1kZ58UVQeujYHjg?e=fVWwLG)
 
 ## Requerimientos No Funcionales:
 
