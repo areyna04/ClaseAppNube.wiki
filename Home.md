@@ -49,6 +49,8 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Video
 
+[Video Evidencia Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/ERA-BG4sZdlEsWWJvjICBPoB9b4sgg0TgJc5ss0SD2jWGw?e=ZegdKI)
+
 ### Pruebas
 
 [Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/Ed-Zj3AOurhKkJ7ZEJWtaI0BQENA_0yEqDO49xU128v4lw?e=N1aIjI)
