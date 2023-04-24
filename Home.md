@@ -51,6 +51,16 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 [Video Evidencia Entrega 2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/ERA-BG4sZdlEsWWJvjICBPoB9b4sgg0TgJc5ss0SD2jWGw?e=ZegdKI)
 
+## Ambiente GCP:
+
+Fileserver, Web-API, Worker-Celary-redis(instance-1)
+
+![image](https://user-images.githubusercontent.com/111325464/233878797-7b91af87-68e6-4477-b07f-126bd80209c1.png)
+
+Cloud-SQL
+
+![image](https://user-images.githubusercontent.com/111325464/233878979-e5de9aa0-53e1-4b87-b822-6f59f7edfacb.png)
+
 ### Pruebas
 
 [Escenario y Pruebas de Estrés API REST y Batch](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/Ed-Zj3AOurhKkJ7ZEJWtaI0BQENA_0yEqDO49xU128v4lw?e=N1aIjI)
