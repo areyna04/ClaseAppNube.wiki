@@ -30,6 +30,16 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 ## Entrega 3 : Entorno Tradicional 
 
 
+### Arquitectura
+
+### Video
+
+[Video Evidencia Entrega 3]()
+
+### Ambiente GCP:
+
+### Pruebas
+
 ## Entrega 1 : Entorno Tradicional 
 
 ### Arquitectura:
@@ -38,7 +48,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Video 
 
-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/ETkwxJhlV2lJuEImK4xY3jQBQeSPELIcQMqw7fUfwruvbw?e=l9Ggi0)
+[Video Entrega 1](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/ETkwxJhlV2lJuEImK4xY3jQBQeSPELIcQMqw7fUfwruvbw?e=l9Ggi0)
 
 ### Pruebas
 
