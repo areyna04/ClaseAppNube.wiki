@@ -27,6 +27,9 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 |6| Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que original o el archivo procesado de un usuario.|
 |7| Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.|
 
+## Entrega 3 : Entorno Tradicional 
+
+
 ## Entrega 1 : Entorno Tradicional 
 
 ### Arquitectura:
