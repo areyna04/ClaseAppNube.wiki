@@ -31,15 +31,17 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Arquitectura
 
-[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/EYKN6peB7TxEtENUqII_NdIBnOLnr0Ot7i4lvXBlvssPRw?e=bJmSkj)
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EcRAxzq1HUVPoldOh3DuWrMBPnHsMAhfnAZZ2HX04mDZ5g?e=7QqnWd)
 
 ### Video
 
-[Video Evidencia Entrega 3]()
+[Video Evidencia Entrega 3](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EQuBITaWVytAmT7cPmi_KxMBQHFduAzR_JiCbdDfiFH6Ew?e=SHY6T5)
 
 ### Ambiente GCP:
 
 ### Pruebas
+
+[Escenario y Pruebas de Estres]()
 
 ## Entrega 1 : Entorno Tradicional 
 
