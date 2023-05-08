@@ -35,7 +35,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Video
 
-[Video Evidencia Entrega 3](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EQuBITaWVytAmT7cPmi_KxMBQHFduAzR_JiCbdDfiFH6Ew?e=SHY6T5)
+[Video Evidencia Entrega 3](https://uniandesmy.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/ETTWuoXfuwpCj1dUEsU_GGQBEbVKD9OKKF4sPSrLCxxTwA?e=HV7HTK)
 
 ### Ambiente GCP:
 
