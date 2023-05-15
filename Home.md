@@ -31,7 +31,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Arquitectura
 
-[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/w_aponte_uniandes_edu_co/EberJ-m4D0dJoWkGiZ3jzcUBDoV3rboSc1YiO4mf0JId0Q?e=o5NHl2)
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/ERysBFKGFRBMiOS6QlXgymEBF1aTG83gE0DNcQniLen99Q?e=5ETeR1)
 
 ### Video
 
@@ -39,7 +39,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Pruebas
 
-
+[Escenario y Pruebas de Estres](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EVqxrCNPQmlHoCWRw6x5mbUBtFIHtlFaObAm3yv2t-hH_g?e=mBeD5t)
 
 ## Entrega 3 : Sistema de Conversión Cloud - Escalabilidad en la Capa Web
 
