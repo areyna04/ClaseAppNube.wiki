@@ -31,7 +31,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Arquitectura
 
-[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/EYsai1IP8wtHgwc2piKs9J4BamJzPbG-zre1KwI47mpt5A?e=hR1BvQ)
+[Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/w_aponte_uniandes_edu_co/EberJ-m4D0dJoWkGiZ3jzcUBDoV3rboSc1YiO4mf0JId0Q?e=o5NHl2)
 
 ### Video
 
