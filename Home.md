@@ -27,9 +27,20 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 |6| Desarrollar y exponer un servicio REST (GET) que permite recuperar/descargar el archivo que original o el archivo procesado de un usuario.|
 |7| Desarrollar y exponer un servicio REST (DELETE) para borrar el archivo original y el archivo convertido de un usuario, si y sólo si el estado del proceso de conversión es Disponible.|
 
+## Entrega 5: Sistema de Conversión Cloud - Despliegue en PaaS
+
+### Arquitectura:
+
+### Video Evidencia:
+
+[Video Entrega 5](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/Eb1y193_D0dFuQ1Bnw9v1aYBK0GZwE-VU5JmvpBWoY22Ww?e=V8hTK6)
+
+### Pruebas
+
+
 ## Entrega 4: Sistema de Conversión Cloud - Escalabilidad en el Backend
 
-### Arquitectura
+### Arquitectura:
 
 [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/ERysBFKGFRBMiOS6QlXgymEBF1aTG83gE0DNcQniLen99Q?e=5ETeR1)
 
