@@ -37,6 +37,7 @@ Se requiere desarrollar aplicación Web que permita a un usuario registrarse, re
 
 ### Pruebas
 
+[Escenario y pruebas de Estres API Rest y Batch](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/Ea-19OLAxJNJrQXCh1PRxp8BhZGwabJrDCtv0d1AivEaTA?e=lFmZq2)
 
 ## Entrega 4: Sistema de Conversión Cloud - Escalabilidad en el Backend
 
